@@ -1,0 +1,15 @@
+Screenshots for: Snack Spot Restaurant POS System
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Main page with menu categories and receipt
+  2.jpg  ->  Order section with summary and payment
+  3.jpg  ->  Receipt with tax and total
+  4.jpg  ->  Login
+  5.jpg  ->  Sign up
+  6.jpg  ->  Profile
+  7.jpg  ->  Settings
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/restaurant-pos.html
+and change the number and caption.

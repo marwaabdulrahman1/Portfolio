@@ -1,0 +1,11 @@
+Screenshots for: Crust &amp; Co. Pizza Menu Website
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Home page
+  2.jpg  ->  Menu with category filters and search
+  3.jpg  ->  Our Story section and order call to action
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/pizza-menu.html
+and change the number and caption.

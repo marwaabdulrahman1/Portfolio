@@ -1,0 +1,31 @@
+Screenshots for: Lebanon Serenity: Tourism Website
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Home page
+  2.jpg  ->  Our services
+  3.jpg  ->  Top destinations
+  4.jpg  ->  Top trips
+  5.jpg  ->  What makes us special and footer
+  6.jpg  ->  Destinations with category filter
+  7.jpg  ->  Explore our trips
+  8.jpg  ->  Trip details
+  9.jpg  ->  Trip booking with total price
+  10.jpg  ->  About us
+  11.jpg  ->  Login
+  12.jpg  ->  Create an account
+  13.jpg  ->  Admin dashboard
+  14.jpg  ->  Manage destinations
+  15.jpg  ->  Manage trips
+  16.jpg  ->  Add a destination
+  17.jpg  ->  Add a trip
+  18.jpg  ->  Bookings management
+  19.jpg  ->  Add images
+  20.jpg  ->  Total persons per trip
+  21.jpg  ->  Add a new admin
+  22.jpg  ->  Conceptual data model
+  23.jpg  ->  Logical data model
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/revitalizing-lebanon.html
+and change the number and caption.

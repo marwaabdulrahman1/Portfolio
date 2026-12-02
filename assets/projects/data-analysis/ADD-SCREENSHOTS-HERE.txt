@@ -1,0 +1,15 @@
+Screenshots for: Social Media and Career Choices of Lebanese University Students
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Descriptive analysis dashboard
+  2.jpg  ->  Correlation matrix of the research constructs
+  3.jpg  ->  Regression: social media influence vs. career decisions and awareness
+  4.jpg  ->  Structural equation model
+  5.jpg  ->  Survey responses in Google Forms
+  6.jpg  ->  Reliability analysis (Cronbach's alpha) in Python
+  7.jpg  ->  Factor loadings after Varimax rotation
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/data-analysis.html
+and change the number and caption.

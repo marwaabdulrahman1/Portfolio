@@ -1,0 +1,10 @@
+Screenshots for: Adaptive Risk-Based Security Framework for Smart-Home IoT Networks
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Cisco Packet Tracer topology for network-policy validation (CICIoT2023)
+  2.jpg  ->  Topology with the quarantine test endpoint (RT-IoT2022)
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/iot-security.html
+and change the number and caption.

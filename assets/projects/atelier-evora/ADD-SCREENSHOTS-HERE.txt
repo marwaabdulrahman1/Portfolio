@@ -1,0 +1,15 @@
+Screenshots for: Atelier Évora Android App
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Home screen
+  2.jpg  ->  Featured products and spring collection
+  3.jpg  ->  Popular categories and customer review
+  4.jpg  ->  Owner login
+  5.jpg  ->  Admin panel
+  6.jpg  ->  Add a product
+  7.jpg  ->  Delete a product
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/atelier-evora.html
+and change the number and caption.

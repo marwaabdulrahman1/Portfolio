@@ -1,0 +1,18 @@
+Screenshots for: Zein Curtains &amp; Furniture Management System
+
+Put your images in this folder with these names (.jpg, .png or .webp all work):
+
+  1.jpg  ->  Home page
+  2.jpg  ->  Featured categories and services
+  3.jpg  ->  Why Zein and how it works
+  4.jpg  ->  Customer reviews and contact footer
+  5.jpg  ->  Product catalogue with search and filters
+  6.jpg  ->  Accessories with prices
+  7.jpg  ->  Service request form
+  8.jpg  ->  Admin dashboard
+  9.jpg  ->  Manage curtain styles (add, edit, delete)
+  10.jpg  ->  Sales report with PDF and Excel export
+
+Optional: add cover.jpg to replace the illustration on the home page card.
+To add more screenshots, copy one <figure class="shot"> block in projects/curtains-management.html
+and change the number and caption.
